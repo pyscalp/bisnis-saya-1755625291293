@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #333333;
+  background-color: #ffffff;
+}
+
+/* Custom active class for NavLink */
+.nav-link.active {
+  @apply text-accent font-semibold;
+}
+
+/* Custom styles for Hero Section background */
+.hero-gradient {
+  background: linear-gradient(135deg, #004d40 0%, #00bfa5 100%);
+}
